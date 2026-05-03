@@ -42,7 +42,7 @@ Enable extensible security testing for future enhancements
 <hr data-start="1247" data-end="1250">
 <h2 data-section-id="q700hr" data-start="1252" data-end="1270">🧱 Architecture</h2>
 <p data-start="1272" data-end="1308">GateKeeper follows a modular design:</p>
-<pre class="overflow-visible! px-0!" data-start="1310" data-end="1602"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼd ͼr"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>tests/</span><br><span>  └── test_endpoints.py       # API test cases</span><br><br><span>utils/</span><br><span>  ├── security.py             # Detection logic</span><br><span>  ├── output.py               # Reporting, scoring, export</span><br><span>  └── api_client.py           # Request handling</span><br><br><span>config/</span><br><span>  └── config.py               # Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+               # Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
 <h3 data-section-id="1k7339f" data-start="1604" data-end="1634">Component Responsibilities</h3>
 <ul data-start="1636" data-end="1945">
 <li data-section-id="ikb9e6" data-start="1636" data-end="1700">
@@ -58,6 +58,8 @@ Data exposure checks
 </li>
 <li data-section-id="1ui8tkh" data-start="1777" data-end="1805">
 Information leakage checks
+<img width="955" height="560" alt="Project GateKeeper Architecture" src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" />
+
 </li>
 <li data-section-id="1y7h8qk" data-start="1808" data-end="1827">
 Header validation
