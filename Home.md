@@ -36,7 +36,7 @@ GateKeeper follows a modular design:
 
 Executes API calls and triggers security checks
 
-***** * security.py****
+******* * security.py******
 
 Contains detection logic:
     * * Data exposure checks
