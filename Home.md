@@ -43,6 +43,7 @@ Enable extensible security testing for future enhancements
 <h2 data-section-id="q700hr" data-start="1252" data-end="1270">🧱 Architecture</h2>
 # Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="">
 <p data-start="1272" data-end="1308">GateKeeper follows a modular design:</p>
+<img width="955" height="560" alt="Project GateKeeper Architecture" src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" />
                </div></div></div></div></div></pre>
 <h3 data-section-id="1k7339f" data-start="1604" data-end="1634">Component Responsibilities</h3>
 <ul data-start="1636" data-end="1945">
@@ -59,7 +60,7 @@ Data exposure checks
 </li>
 <li data-section-id="1ui8tkh" data-start="1777" data-end="1805">
 Information leakage checks
-<img width="955" height="560" alt="Project GateKeeper Architecture" src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" />
+
 
 </li>
 <li data-section-id="1y7h8qk" data-start="1808" data-end="1827">
