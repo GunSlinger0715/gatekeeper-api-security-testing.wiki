@@ -39,15 +39,22 @@ Executes API calls and triggers security checks
 ******* * security.py******
 
 Contains detection logic:
+
     * * Data exposure checks
+
     * * Information leakage checks
+
     * * Header validation
 
 ****output.py****
 
 Handles:
+
     * * Console output (color-coded)
+
     * * Risk scoring
+
     * * Summary reporting
+
     * * JSON export
 
