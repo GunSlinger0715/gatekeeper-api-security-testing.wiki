@@ -28,16 +28,7 @@ The primary goals of GateKeeper are:
 
 GateKeeper follows a modular design:
 
-tests/
-  └── test_endpoints.py       # API test cases
-
-utils/
-  ├── security.py             # Detection logic
-  ├── output.py               # Reporting, scoring, export
-  └── api_client.py           # Request handling
-
-config/
-  └── config.py               # Environment configuration
+<img width="440" height="222" alt="Architecture" src="https://github.com/user-attachments/assets/e781105e-f5f8-4876-ad82-672f2ce3b2bc" />
 
 ****## ## Component Responsibilities****
 ****tests/****
