@@ -31,14 +31,20 @@ GateKeeper follows a modular design:
 <img width="440" height="222" alt="Architecture" src="https://github.com/user-attachments/assets/e781105e-f5f8-4876-ad82-672f2ce3b2bc" />
 
 ****## ## Component Responsibilities****
+
 ****tests/****
+
 Executes API calls and triggers security checks
+
 ***** * security.py****
+
 Contains detection logic:
     * * Data exposure checks
     * * Information leakage checks
     * * Header validation
+
 ****output.py****
+
 Handles:
     * * Console output (color-coded)
     * * Risk scoring
