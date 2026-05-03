@@ -181,6 +181,8 @@ Color-coded results:
 <p data-start="2996" data-end="3026">GateKeeper exports results to:</p>
 
 <img width="465" height="186" alt="JSON export" src="https://github.com/user-attachments/assets/b902d1c5-ae1f-4000-9762-174595204d24" />
+<p><strong>Example:</strong></p>
+<img width="419" height="213" alt="JSON example" src="https://github.com/user-attachments/assets/9c120bb9-a9a8-4a5d-9068-f3e998db353b" />
 
 <h2 data-section-id="nfsavu" data-start="3190" data-end="3216">🗺️ Development Roadmap</h2>
 <p data-start="3218" data-end="3258">GateKeeper is being developed in phases:</p>
