@@ -41,8 +41,9 @@ Enable extensible security testing for future enhancements
 </ul>
 <hr data-start="1247" data-end="1250">
 <h2 data-section-id="q700hr" data-start="1252" data-end="1270">🧱 Architecture</h2>
+# Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="">
 <p data-start="1272" data-end="1308">GateKeeper follows a modular design:</p>
-               # Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+               </div></div></div></div></div></pre>
 <h3 data-section-id="1k7339f" data-start="1604" data-end="1634">Component Responsibilities</h3>
 <ul data-start="1636" data-end="1945">
 <li data-section-id="ikb9e6" data-start="1636" data-end="1700">
