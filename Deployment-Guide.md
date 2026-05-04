@@ -77,11 +77,11 @@ After execution, GateKeeper generates:
 
 * 📁 JSON Report (for automation and auditing)
 
-Example structure:
+### 📁 Example Report Structure
 
-/reports/
-   
-   └── gatekeeper_report.json
+```bash
+reports/
+└── gatekeeper_report.json
 
 **🔄 7. CI/CD Deployment**
 
