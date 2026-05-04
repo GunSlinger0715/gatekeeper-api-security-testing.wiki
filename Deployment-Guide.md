@@ -79,11 +79,11 @@ After execution, GateKeeper generates:
 
 ### 📁 Example Report Structure
 
-```bash
+
 reports/
 └── gatekeeper_report.json
 
-****🔄 7. CI/CD Deployment****
+**🔄 7. CI/CD Deployment**
 
 GateKeeper can be deployed as part of your CI/CD pipeline to enforce** pre-deployment security validation.**
 
