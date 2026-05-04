@@ -1,74 +1,73 @@
 🚀 Deployment Guide
 🔐 Overview
 
-Project GateKeeper is designed to be lightweight and easy to deploy in both local and CI/CD environments. It requires minimal configuration and can be integrated into existing QA or DevSecOps workflows.
+Project GateKeeper is designed to be lightweight and easy to deploy in both local environments and CI/CD pipelines.
 
-⚙️ 1. Prerequisites
+It enables teams to:
 
-Before deploying GateKeeper, ensure the following:
+Test APIs against real endpoints
+Detect security risks early
+Integrate security checks into automated workflows
+⚙️ Prerequisites
+
+Before deploying GateKeeper, ensure:
 
 Python 3.10+
 pip installed
 Internet access (for external API testing)
-📦 2. Installation
-
-Clone the repository:
-
+📦 Installation
+Clone the Repository
 git clone https://github.com/your-repo/project-gatekeeper.git
 cd project-gatekeeper
-
-Install dependencies:
-
+Install Dependencies
 pip install -r requirements.txt
-🌐 3. Environment Configuration
+🌐 Environment Configuration
+🔹 Required Configuration
 
-Yes—you do need more than just BASE_URL conceptually, but in practice, you keep it simple.
+Set the target API:
 
-Minimum Required Variable
 export BASE_URL=https://dummyjson.com
-Optional Enhancements (Makes You Look Advanced)
+🔹 Optional Configuration (Advanced)
 export TIMEOUT=10
 export ENABLE_HEADER_CHECKS=true
 export ENABLE_TOKEN_ANALYSIS=true
 export OUTPUT_FORMAT=json
 
+💡 These options allow customization of analysis behavior and output.
 
-🧪 4. Running the Tool Locally
-
-Execute tests using pytest:
-
+🧪 Running GateKeeper Locally
 pytest tests/ -v
+🔍 What Happens During Execution
 
-Expected behavior:
+GateKeeper will:
 
-Sends requests to configured BASE_URL
-Analyzes responses
-Outputs:
-Color-coded terminal results
+Send requests to the configured API
+Analyze responses for:
+Sensitive data exposure
+Token anomalies
+Security headers
+Information leakage
+Generate:
+Color-coded terminal output
 Risk scoring summary
-JSON report (if enabled)
-🔍 5. Example Test Execution
+JSON report (optional)
+📌 Example Test Run
 BASE_URL=https://dummyjson.com pytest tests/test_api_security.py
-
-Tested endpoint:
-
+Endpoint Tested
 GET /users/1
-📊 6. Output Artifacts
+📊 Output Artifacts
 
-After execution, GateKeeper generates:
+After execution:
 
-📄 Terminal Report (real-time feedback)
+📄 Terminal Report (real-time results)
 📁 JSON Report (for automation and auditing)
-
-Example structure:
-
 /reports/
    └── gatekeeper_report.json
-🔄 7. CI/CD Deployment (High Value Section)
+🔄 CI/CD Integration
 
-GateKeeper can be deployed as part of your CI/CD pipeline to enforce pre-deployment security validation.
+GateKeeper can be integrated into CI/CD pipelines to enforce pre-deployment security validation.
 
-Example: GitHub Actions
+⚙️ GitHub Actions Example
 name: GateKeeper Scan
 
 on: [push]
@@ -92,9 +91,9 @@ jobs:
         env:
           BASE_URL: https://dummyjson.com
         run: pytest tests/
-🚦 8. Deployment Gate (Optional but Powerful)
+🚦 Deployment Gate (Security Enforcement)
 
-To enforce security before deployment:
+GateKeeper can block deployments when critical risks are detected.
 
 if risk_score >= 75:
     exit(1)
