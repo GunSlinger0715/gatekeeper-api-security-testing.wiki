@@ -82,7 +82,7 @@ After execution, GateKeeper generates:
 
 reports/
 
-   └── gatekeeper_report.json
+     └── gatekeeper_report.json
 
 **🔄 7. CI/CD Deployment**
 
