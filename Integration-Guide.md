@@ -1,43 +1,69 @@
-🔗 Integration Guide
-🔐 Overview
+<h2>🔗 Integration Guide</h2>
 
-Project GateKeeper is designed to integrate seamlessly into modern QA, DevOps, and DevSecOps workflows.
+<hr>
 
-It can be used to:
+<h2>🔐 Overview</h2>
 
-Test APIs against real endpoints
-Detect security risks early
-Integrate security checks into automated workflows
-🧭 Where GateKeeper Fits
+<p>
+Project GateKeeper is designed to integrate seamlessly into modern <strong>QA, DevOps, and DevSecOps workflows</strong>.
+</p>
 
-GateKeeper operates as a security validation layer within the software development lifecycle.
+<p>It can be used to:</p>
 
+<ul>
+  <li>Test APIs against real endpoints</li>
+  <li>Detect security risks early</li>
+  <li>Integrate security checks into automated workflows</li>
+</ul>
+
+<hr>
+
+<h2>🧭 Where GateKeeper Fits</h2>
+
+<p>
+GateKeeper operates as a <strong>security validation layer</strong> within the software development lifecycle.
+</p>
+
+<pre>
 Developer → QA Testing → GateKeeper → CI/CD Pipeline → Deployment
-🔄 Integration Points
+</pre>
 
-GateKeeper can be integrated at multiple stages of development and deployment.
+<hr>
 
-🔹 Local Development
+<h2>🔄 Integration Points</h2>
 
-Developers or QA engineers can run GateKeeper during development:
+<p>GateKeeper can be integrated at multiple stages of development and deployment.</p>
 
+<h3>🔹 Local Development</h3>
+
+<p>Developers or QA engineers can run GateKeeper during development:</p>
+
+<pre>
 pytest tests/ -v
+</pre>
 
-✔ Catch issues early
-✔ Validate API responses during development
+<p>✔ Catch issues early<br>
+✔ Validate API responses during development</p>
 
-🔹 Manual QA / Pre-Release Testing
+<h3>🔹 Manual QA / Pre-Release Testing</h3>
 
-GateKeeper can be used during QA validation:
+<p>GateKeeper can be used during QA validation:</p>
 
-Test new endpoints before release
-Validate response structure and security headers
-Identify exposed sensitive data
-🔹 CI/CD Pipeline (Primary Use Case)
+<ul>
+  <li>Test new endpoints before release</li>
+  <li>Validate response structure and security headers</li>
+  <li>Identify exposed sensitive data</li>
+</ul>
 
-GateKeeper is most effective when integrated into CI/CD pipelines.
+<h3>🔹 CI/CD Pipeline (Primary Use Case)</h3>
 
-📊 CI/CD Execution Flow
+<p>GateKeeper is most effective when integrated into CI/CD pipelines.</p>
+
+<hr>
+
+<h2>📊 CI/CD Execution Flow</h2>
+
+<pre>
 Code Push
    ↓
 CI Pipeline Triggered
@@ -48,9 +74,15 @@ Analyze API Responses
    ↓
 Generate Risk Score
    ↓
-✔ Pass → Continue Deployment  
+✔ Pass → Continue Deployment
 ❌ Fail → Block Deployment
-⚙️ GitHub Actions Example
+</pre>
+
+<hr>
+
+<h2>⚙️ GitHub Actions Example</h2>
+
+<pre>
 name: GateKeeper Security Scan
 
 on: [push, pull_request]
@@ -75,38 +107,63 @@ jobs:
         env:
           BASE_URL: https://dummyjson.com
         run: pytest tests/ -v
-🚦 Security Gate Enforcement
+</pre>
 
-GateKeeper can act as a deployment gate based on risk scoring.
+<hr>
 
-Example Logic
+<h2>🚦 Security Gate Enforcement</h2>
+
+<p>
+GateKeeper can act as a <strong>deployment gate</strong> based on risk scoring.
+</p>
+
+<h3>Example Logic</h3>
+
+<pre>
 if risk_score >= 75:
     exit(1)
-🧪 Real-World Usage Scenario
-New API Endpoint Deployment
-1. Developer creates a new endpoint  
-2. Code is pushed to repository  
-3. CI/CD pipeline is triggered  
-4. GateKeeper runs security tests  
-5. Sensitive data or issues are detected  
-6. Risk score is calculated  
+</pre>
 
-👉 If critical:
+<hr>
 
-Deployment is blocked
-Issue is flagged for remediation
+<h2>🧪 Real-World Usage Scenario</h2>
 
-👉 If acceptable:
+<h3>New API Endpoint Deployment</h3>
 
-Deployment continues
-🧠 Benefits of Integration
-🔐 Detects API security issues early
-⚡ Integrates directly into CI/CD workflows
-🚀 Enables shift-left security practices
-🧪 Enhances QA testing with security validation
-🔧 Integration Best Practices
-Run GateKeeper on every pull request
-Use environment variables for configuration
-Store JSON reports for auditing
-Combine with functional API testing
-Adjust risk thresholds based on team needs
+<pre>
+1. Developer creates a new endpoint
+2. Code is pushed to repository
+3. CI/CD pipeline is triggered
+4. GateKeeper runs security tests
+5. Sensitive data or issues are detected
+6. Risk score is calculated
+</pre>
+
+<p><strong>👉 If critical:</strong><br>
+Deployment is blocked and issue is flagged for remediation</p>
+
+<p><strong>👉 If acceptable:</strong><br>
+Deployment continues</p>
+
+<hr>
+
+<h2>🧠 Benefits of Integration</h2>
+
+<ul>
+  <li>🔐 Detects API security issues early</li>
+  <li>⚡ Integrates directly into CI/CD workflows</li>
+  <li>🚀 Enables shift-left security practices</li>
+  <li>🧪 Enhances QA testing with security validation</li>
+</ul>
+
+<hr>
+
+<h2>🔧 Integration Best Practices</h2>
+
+<ul>
+  <li>Run GateKeeper on every <strong>pull request</strong></li>
+  <li>Use environment variables for configuration</li>
+  <li>Store JSON reports for auditing</li>
+  <li>Combine with functional API testing</li>
+  <li>Adjust risk thresholds based on team needs</li>
+</ul>
