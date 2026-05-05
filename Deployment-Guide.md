@@ -16,6 +16,36 @@ Detect security risks early
 Integrate security checks into automated workflows
 </li>
 </ul>
+---
+
+## 🔄 Deployment & Execution Flow
+[ Developer / QA ]
+        ↓
+ Run GateKeeper (pytest)
+        ↓
+ Send API Request → BASE_URL
+        ↓
+ Receive API Response
+        ↓
+ ┌─────────────────────────────┐
+ │ Detection Engine            │
+ │ - Sensitive Data Detection  │
+ │ - Token Analysis            │
+ │ - Header Validation         │
+ │ - Info Leakage Detection    │
+ └─────────────────────────────┘
+        ↓
+ Risk Scoring Engine
+        ↓
+ ┌─────────────────────────────┐
+ │ Output                      │
+ │ - Terminal Report           │
+ │ - JSON Report               │
+ └─────────────────────────────┘
+        ↓
+ CI/CD Decision (Optional)
+        ↓
+ ✔ Pass  |  ❌ Block Deployment
 <hr data-start="763" data-end="766">
 <h2 data-section-id="16qpaeu" data-start="768" data-end="787">⚙️ Prerequisites</h2>
 <p data-start="789" data-end="825">Before deploying GateKeeper, ensure:</p>
