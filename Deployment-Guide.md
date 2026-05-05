@@ -86,47 +86,49 @@ reports/
 
 **🔄 7. CI/CD Deployment**
 
-GateKeeper can be deployed as part of your CI/CD pipeline to enforce** pre-deployment security validation.**
+GateKeeper can be integrated into CI/CD pipelines to enforce **pre-deployment security validation**.
 
-**Example: GitHub Actions**
+---
 
+### ⚙️ GitHub Actions Example
+
+```yaml
 name: GateKeeper Scan
 
 on: [push]
 
 jobs:
-
-  test:
-
+  security-test:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
 
-      - uses: actions/checkout@v3
-
-      - name: Setup Python
-
+      - name: Set Up Python
         uses: actions/setup-python@v4
-
         with:
-
           python-version: '3.11'
 
       - name: Install Dependencies
+        run: |
+          pip install -r requirements.txt
 
-        run: pip install -r requirements.txt
-
-      - name: Run GateKeeper
-
+      - name: Run GateKeeper Tests
         env:
           BASE_URL: https://dummyjson.com
+        run: |
+          pytest tests/ -v
 
-        run: pytest tests/
+**🚦 8.Deployment Gate (Security Enforcement)
 
-**🚦 8. Deployment Gate (Optional)**
+GateKeeper can be configured to **block deployments** when critical risks are detected.
 
-To enforce security before deployment:
+---
 
+### 🔐 Example Logic
+
+```python
 if risk_score >= 75:
-
+    print("❌ CRITICAL RISK DETECTED - BLOCKING DEPLOYMENT")
     exit(1)
