@@ -33,7 +33,7 @@ Internet access (for external API testing)
 <hr data-start="637" data-end="640">
 <h2 data-section-id="hwjzgi" data-start="642" data-end="660">📦 <html>
 <body>
-<!--StartFragment--><h2 data-section-id="hwjzgi" data-start="801" data-end="819">📦 Installation</h2>
+<!--StartFragment--><h2 data-section-id="hwjzgi" data-start="801" data-end="819"> Installation</h2>
 <h3 data-section-id="1g9upm6" data-start="821" data-end="848">📥 Clone the Repository</h3>
 <pre class="overflow-visible! px-0!" data-start="850" data-end="945"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼd ͼr"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span class="ͼl">git</span><span> clone https://github.com/your-repo/project-gatekeeper.git</span><br><span class="ͼl">cd</span><span> project-gatekeeper</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
 <hr data-start="947" data-end="950">
