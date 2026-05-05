@@ -1,256 +1,225 @@
-<html>
-<body>
-<!--StartFragment--><h2 data-section-id="asq6ig" data-start="401" data-end="426">🛡️ Project GateKeeper</h2>
-<h3 data-section-id="cibsat" data-start="428" data-end="440">Overview</h3>
-<p data-start="442" data-end="668">GateKeeper is an API security testing framework designed to evaluate REST endpoints for common security weaknesses. It combines functional validation with security analysis to provide actionable insights into API risk posture.</p>
-<p data-start="670" data-end="714">The framework performs automated checks for:</p>
-<ul data-start="715" data-end="815">
-<li data-section-id="1oizt2j" data-start="715" data-end="730">
-Data exposure
-</li>
-<li data-section-id="su4ois" data-start="731" data-end="752">
-Information leakage
-</li>
-<li data-section-id="17npypy" data-start="753" data-end="780">
-Security header integrity
-</li>
-<li data-section-id="vl9iin" data-start="781" data-end="815">
-Risk-based scoring and reporting
-</li>
-</ul>
-<p data-start="817" data-end="921">GateKeeper produces both human-readable console output and structured JSON results for further analysis.</p>
-<hr data-start="923" data-end="926">
-<h2 data-section-id="1ez9ai2" data-start="928" data-end="944">🎯 Objectives</h2>
-<p data-start="946" data-end="982">The primary goals of GateKeeper are:</p>
-<ul data-start="984" data-end="1245">
-<li data-section-id="l4arpd" data-start="984" data-end="1038">
-Identify security misconfigurations in API responses
-</li>
-<li data-section-id="1rbwuuf" data-start="1039" data-end="1089">
-Detect potential data exposure and leakage risks
-</li>
-<li data-section-id="1bwsgwf" data-start="1090" data-end="1140">
-Enforce best practices for HTTP security headers
-</li>
-<li data-section-id="mk1x8y" data-start="1141" data-end="1184">
-Provide a standardized risk scoring model
-</li>
-<li data-section-id="v0lnjj" data-start="1185" data-end="1245">
-Enable extensible security testing for future enhancements
-</li>
-</ul>
-<hr data-start="1247" data-end="1250">
-<h2 data-section-id="q700hr" data-start="1252" data-end="1270">🧱 Architecture</h2>
-# Environment configuration</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="">
-<p data-start="1272" data-end="1308">GateKeeper follows a modular design:</p>
-<img width="955" height="560" alt="Project GateKeeper Architecture" src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" />
-               </div></div></div></div></div></pre>
-<h3 data-section-id="1k7339f" data-start="1604" data-end="1634">Component Responsibilities</h3>
-<ul data-start="1636" data-end="1945">
-<li data-section-id="ikb9e6" data-start="1636" data-end="1700">
-<strong data-start="1638" data-end="1648">tests/</strong><br data-start="1648" data-end="1651">
-Executes API calls and triggers security checks
-</li>
-<li data-section-id="kzow53" data-start="1702" data-end="1827">
-<strong data-start="1704" data-end="1719">security.py</strong><br data-start="1719" data-end="1722">
-Contains detection logic:
-<ul data-start="1752" data-end="1827">
-<li data-section-id="1hpxtum" data-start="1752" data-end="1774">
-Data exposure checks
-</li>
-<li data-section-id="1ui8tkh" data-start="1777" data-end="1805">
-Information leakage checks
+<h2>🛡️ Project GateKeeper</h2>
 
+<hr>
 
-</li>
-<li data-section-id="1y7h8qk" data-start="1808" data-end="1827">
-Header validation
-</li>
-</ul>
-</li>
-<li data-section-id="zzidax" data-start="1829" data-end="1945">
-<strong data-start="1831" data-end="1844">output.py</strong><br data-start="1844" data-end="1847">
-Handles:
-<ul data-start="1860" data-end="1945">
-<li data-section-id="t6yvlk" data-start="1860" data-end="1890">
-Console output (color-coded)
-</li>
-<li data-section-id="32m0w6" data-start="1893" data-end="1907">
-Risk scoring
-</li>
-<li data-section-id="el5tpm" data-start="1910" data-end="1929">
-Summary reporting
-</li>
-<li data-section-id="1yod66s" data-start="1932" data-end="1945">
-JSON export
-</li>
-</ul>
-</li>
-</ul>
-<hr data-start="1947" data-end="1950">
-<h2 data-section-id="4ulpzf" data-start="1952" data-end="1973">🔐 Security Checks</h2>
-<h3 data-section-id="1w9ebjp" data-start="1975" data-end="2005">1. Data Exposure Detection</h3>
-<p data-start="2006" data-end="2070">Identifies potentially sensitive data returned in API responses.</p>
-<hr data-start="2072" data-end="2075">
-<h3 data-section-id="c4vzh5" data-start="2077" data-end="2113">2. Information Leakage Detection</h3>
-<p data-start="2114" data-end="2178">Detects exposure of internal system details via headers such as:</p>
-<ul data-start="2179" data-end="2206">
-<li data-section-id="w5tqr1" data-start="2179" data-end="2189">
-<code data-start="2181" data-end="2189">Server</code>
-</li>
-<li data-section-id="63vhed" data-start="2190" data-end="2206">
-<code data-start="2192" data-end="2206">X-Powered-By</code>
-</li>
-</ul>
-<hr data-start="2208" data-end="2211">
-<h3 data-section-id="1ohxlit" data-start="2213" data-end="2245">3. Security Header Integrity</h3>
-<p data-start="2247" data-end="2299">Validates presence and configuration of key headers:</p>
-<ul data-start="2301" data-end="2436">
-<li data-section-id="17xpsxi" data-start="2301" data-end="2328">
-Strict-Transport-Security
-</li>
-<li data-section-id="2qnx8d" data-start="2329" data-end="2346">
-X-Frame-Options
-</li>
-<li data-section-id="1eykl1z" data-start="2347" data-end="2372">
-Content-Security-Policy
-</li>
-<li data-section-id="flwyhy" data-start="2373" data-end="2390">
-Referrer-Policy
-</li>
-<li data-section-id="1piden1" data-start="2391" data-end="2411">
-Permissions-Policy
-</li>
-<li data-section-id="kb5xj0" data-start="2412" data-end="2436">
-X-Content-Type-Options
-</li>
-</ul>
-<hr data-start="2438" data-end="2441">
-<h2 data-section-id="i9mqd6" data-start="2443" data-end="2463">📊 Scoring System</h2>
-<p data-start="2465" data-end="2525">Each endpoint is evaluated using a risk-based scoring model.</p>
-<h3 data-section-id="26lcg5" data-start="2527" data-end="2544">Scoring Logic</h3>
-<ul data-start="2546" data-end="2677">
-<li data-section-id="apyap7" data-start="2546" data-end="2571">
-Starting Score: <strong data-start="2564" data-end="2571">100</strong>
-</li>
-<li data-section-id="1jb1c1c" data-start="2572" data-end="2677">
-Deductions applied for:
-<ul data-start="2600" data-end="2677">
-<li data-section-id="l0z75i" data-start="2600" data-end="2626">
-Missing security headers
-</li>
-<li data-section-id="su4ois" data-start="2629" data-end="2650">
-Information leakage
-</li>
-<li data-section-id="lu8urh" data-start="2653" data-end="2677">
-Data exposure findings
-</li>
-</ul>
-</li>
-</ul>
-<h3 data-section-id="8isom8" data-start="2679" data-end="2694">Risk Levels</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Score Range | Risk Level
--- | --
-80–100 | LOW RISK
-60–79 | MEDIUM RISK
-0–59 | HIGH RISK
+<h2>🔐 Overview</h2>
 
-</div></div>
-<hr data-start="2836" data-end="2839">
-<h2 data-section-id="1brp7et" data-start="2841" data-end="2866">🖥️ Output &amp; Reporting</h2>
-<h3 data-section-id="1upiv8u" data-start="2868" data-end="2886">Console Output</h3>
-<ul data-start="2887" data-end="2972">
-<li data-section-id="1p3fuvp" data-start="2887" data-end="2972">
-Color-coded results:
-<ul data-start="2912" data-end="2972">
-<li data-section-id="12lowol" data-start="2912" data-end="2928">
-✅ Green → Pass
-</li>
-<li data-section-id="1ocoycb" data-start="2931" data-end="2952">
-⚠️ Yellow → Warning
-</li>
-<li data-section-id="ez1zb9" data-start="2955" data-end="2972">
-❌ Red → Failure
-</li>
-</ul>
-</li>
-</ul>
-<hr data-start="2974" data-end="2977">
-<h3 data-section-id="19iej16" data-start="2979" data-end="2994">JSON Export</h3>
-<p data-start="2996" data-end="3026">GateKeeper exports results to:</p>
+<p>
+GateKeeper is an API security testing framework designed to evaluate REST endpoints for common security weaknesses.
+It combines <strong>functional validation</strong> with <strong>security analysis</strong> to provide actionable insights into API risk posture.
+</p>
 
-<img width="465" height="186" alt="JSON export" src="https://github.com/user-attachments/assets/b902d1c5-ae1f-4000-9762-174595204d24" />
+<p>The framework performs automated checks for:</p>
+
+<ul>
+  <li>Data exposure</li>
+  <li>Information leakage</li>
+  <li>Security header integrity</li>
+  <li>Risk-based scoring and reporting</li>
+</ul>
+
+<p>
+GateKeeper produces both <strong>human-readable console output</strong> and <strong>structured JSON results</strong> for further analysis.
+</p>
+
+<hr>
+
+<h2>🎯 Objectives</h2>
+
+<ul>
+  <li>Identify security misconfigurations in API responses</li>
+  <li>Detect potential data exposure and leakage risks</li>
+  <li>Enforce best practices for HTTP security headers</li>
+  <li>Provide a standardized risk scoring model</li>
+  <li>Enable extensible security testing for future enhancements</li>
+</ul>
+
+<hr>
+
+<h2>🧱 Architecture</h2>
+
+<p>GateKeeper follows a modular design:</p>
+
+<img src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" alt="GateKeeper Architecture" width="800">
+
+<hr>
+
+<h3>🧩 Component Responsibilities</h3>
+
+<ul>
+  <li>
+    <strong>tests/</strong><br>
+    Executes API calls and triggers security checks
+  </li>
+
+  <li>
+    <strong>security.py</strong><br>
+    Contains detection logic:
+    <ul>
+      <li>Data exposure checks</li>
+      <li>Information leakage checks</li>
+      <li>Header validation</li>
+    </ul>
+  </li>
+
+  <li>
+    <strong>output.py</strong><br>
+    Handles:
+    <ul>
+      <li>Console output (color-coded)</li>
+      <li>Risk scoring</li>
+      <li>Summary reporting</li>
+      <li>JSON export</li>
+    </ul>
+  </li>
+</ul>
+
+<hr>
+
+<h2>🔐 Security Checks</h2>
+
+<h3>1. Data Exposure Detection</h3>
+<p>Identifies potentially sensitive data returned in API responses.</p>
+
+<hr>
+
+<h3>2. Information Leakage Detection</h3>
+<p>Detects exposure of internal system details via headers such as:</p>
+
+<ul>
+  <li><code>Server</code></li>
+  <li><code>X-Powered-By</code></li>
+</ul>
+
+<hr>
+
+<h3>3. Security Header Integrity</h3>
+<p>Validates presence and configuration of key headers:</p>
+
+<ul>
+  <li>Strict-Transport-Security</li>
+  <li>X-Frame-Options</li>
+  <li>Content-Security-Policy</li>
+  <li>Referrer-Policy</li>
+  <li>Permissions-Policy</li>
+  <li>X-Content-Type-Options</li>
+</ul>
+
+<hr>
+
+<h2>📊 Scoring System</h2>
+
+<p>Each endpoint is evaluated using a risk-based scoring model.</p>
+
+<h3>Scoring Logic</h3>
+
+<ul>
+  <li>Starting Score: <strong>100</strong></li>
+  <li>
+    Deductions applied for:
+    <ul>
+      <li>Missing security headers</li>
+      <li>Information leakage</li>
+      <li>Data exposure findings</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>Risk Levels</h3>
+
+<table>
+  <tr>
+    <th>Score Range</th>
+    <th>Risk Level</th>
+  </tr>
+  <tr>
+    <td>80–100</td>
+    <td>LOW RISK</td>
+  </tr>
+  <tr>
+    <td>60–79</td>
+    <td>MEDIUM RISK</td>
+  </tr>
+  <tr>
+    <td>0–59</td>
+    <td>HIGH RISK</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🖥️ Output & Reporting</h2>
+
+<h3>Console Output</h3>
+
+<ul>
+  <li>
+    Color-coded results:
+    <ul>
+      <li>✅ Green → Pass</li>
+      <li>⚠️ Yellow → Warning</li>
+      <li>❌ Red → Failure</li>
+    </ul>
+  </li>
+</ul>
+
+<hr>
+
+<h3>JSON Export</h3>
+
+<p>GateKeeper exports structured results for automation and auditing:</p>
+
+<img src="https://github.com/user-attachments/assets/b902d1c5-ae1f-4000-9762-174595204d24" width="400">
+
 <p><strong>Example:</strong></p>
-<img width="419" height="213" alt="JSON example" src="https://github.com/user-attachments/assets/9c120bb9-a9a8-4a5d-9068-f3e998db353b" />
 
-<h2 data-section-id="nfsavu" data-start="3190" data-end="3216">🗺️ Development Roadmap</h2>
-<p data-start="3218" data-end="3258">GateKeeper is being developed in phases:</p>
-<hr data-start="3260" data-end="3263">
-<h3 data-section-id="xv55tw" data-start="3265" data-end="3293">Phase 1 — Core Testing ✅</h3>
-<ul data-start="3294" data-end="3341">
-<li data-section-id="1db06e8" data-start="3294" data-end="3315">
-Endpoint validation
-</li>
-<li data-section-id="1lajv7i" data-start="3316" data-end="3341">
-Basic response handling
-</li>
+<img src="https://github.com/user-attachments/assets/9c120bb9-a9a8-4a5d-9068-f3e998db353b" width="400">
+
+<hr>
+
+<h2>🗺️ Development Roadmap</h2>
+
+<h3>Phase 1 — Core Testing ✅</h3>
+<ul>
+  <li>Endpoint validation</li>
+  <li>Basic response handling</li>
 </ul>
-<hr data-start="3343" data-end="3346">
-<h3 data-section-id="tg32b2" data-start="3348" data-end="3381">Phase 2 — Security Analysis ✅</h3>
-<ul data-start="3382" data-end="3495">
-<li data-section-id="rm5j1h" data-start="3382" data-end="3407">
-Header integrity checks
-</li>
-<li data-section-id="1q7lnrf" data-start="3408" data-end="3439">
-Information leakage detection
-</li>
-<li data-section-id="1io6wcj" data-start="3440" data-end="3461">
-Risk scoring system
-</li>
-<li data-section-id="11beq41" data-start="3462" data-end="3481">
-Console reporting
-</li>
-<li data-section-id="1yod66s" data-start="3482" data-end="3495">
-JSON export
-</li>
+
+<hr>
+
+<h3>Phase 2 — Security Analysis ✅</h3>
+<ul>
+  <li>Header integrity checks</li>
+  <li>Information leakage detection</li>
+  <li>Risk scoring system</li>
+  <li>Console reporting</li>
+  <li>JSON export</li>
 </ul>
-<hr data-start="3497" data-end="3500">
-<h3 data-section-id="e7gc02" data-start="3502" data-end="3544">Phase 3 — Advanced Detection (Planned)</h3>
-<h4 data-start="3546" data-end="3584">Sensitive Field Pattern Detection</h4>
-<p data-start="3585" data-end="3641">Detect sensitive data in API response bodies, including:</p>
-<ul data-start="3643" data-end="3735">
-<li data-section-id="wk4l9g" data-start="3643" data-end="3660">
-Email addresses
-</li>
-<li data-section-id="1b45azq" data-start="3661" data-end="3678">
-Password fields
-</li>
-<li data-section-id="v2jtog" data-start="3679" data-end="3702">
-Authentication tokens
-</li>
-<li data-section-id="an8g89" data-start="3703" data-end="3735">
-Social Security Numbers (SSNs)
-</li>
+
+<hr>
+
+<h3>Phase 3 — Advanced Detection (Planned)</h3>
+
+<h4>Sensitive Field Pattern Detection</h4>
+
+<ul>
+  <li>Email addresses</li>
+  <li>Password fields</li>
+  <li>Authentication tokens</li>
+  <li>Social Security Numbers (SSNs)</li>
 </ul>
-<p data-start="3737" data-end="3807"><strong data-start="3737" data-end="3750">Priority:</strong> High<br data-start="3755" data-end="3758">
-<strong data-start="3758" data-end="3773">Dependency:</strong> Builds on Phase 2 detection logic</p>
-<hr data-start="3809" data-end="3812">
-<h2 data-section-id="8yvppy" data-start="3814" data-end="3839">🚀 Future Enhancements</h2>
-<ul data-start="3841" data-end="4014">
-<li data-section-id="17px83w" data-start="3841" data-end="3884">
-HTML report generation (visual dashboard)
-</li>
-<li data-section-id="zm6m59" data-start="3885" data-end="3921">
-CI/CD integration (GitHub Actions)
-</li>
-<li data-section-id="18hstke" data-start="3922" data-end="3964">
-Authentication and authorization testing
-</li>
-<li data-section-id="1wx1aaa" data-start="3965" data-end="3993">
-Historical result tracking
-</li>
-<li data-section-id="1lc9yd7" data-start="3994" data-end="4014">
-Custom rule engine</li></ul><!--EndFragment-->
-</body>
-</html>
+
+<p><strong>Priority:</strong> High<br>
+<strong>Dependency:</strong> Builds on Phase 2 detection logic</p>
+
+<hr>
+
+<h2>🚀 Future Enhancements</h2>
+
+<ul>
+  <li>HTML report generation (visual dashboard)</li>
+  <li>CI/CD integration (GitHub Actions)</li>
+  <li>Authentication and authorization testing</li>
+  <li>Historical result tracking</li>
+  <li>Custom rule engine</li>
+</ul>
