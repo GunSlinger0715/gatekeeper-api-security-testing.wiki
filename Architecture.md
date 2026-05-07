@@ -1,180 +1,125 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project GateKeeper - Architecture</title>
+# Project GateKeeper Architecture
 
-    <style>
-        body {
-            background-color: #0f1117;
-            color: #e6edf3;
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            line-height: 1.6;
-        }
+## Overview
 
-        h1 {
-            color: #58a6ff;
-            border-bottom: 2px solid #30363d;
-            padding-bottom: 10px;
-        }
+Project GateKeeper is a modular API security analysis framework designed to combine deterministic security validation with structured risk analysis and extensible intelligent detection capabilities.
 
-        h2 {
-            color: #79c0ff;
-            margin-top: 40px;
-        }
+The framework blends traditional API testing methodologies with lightweight security analysis to identify vulnerabilities, misconfigurations, information leakage, and sensitive data exposure within API responses.
 
-        code {
-            background-color: #161b22;
-            padding: 2px 6px;
-            border-radius: 4px;
-            color: #ff7b72;
-        }
+---
 
-        pre {
-            background-color: #161b22;
-            padding: 15px;
-            border-radius: 6px;
-            overflow-x: auto;
-            border: 1px solid #30363d;
-        }
+## Detection Pipeline
 
-        .section {
-            margin-bottom: 40px;
-        }
+<div style="background-color:#161b22;padding:15px;border-left:4px solid #58a6ff;">
 
-        .highlight {
-            color: #3fb950;
-            font-weight: bold;
-        }
+API Response  
+↓  
+Security Analysis  
+↓  
+Structured Findings Generation  
+↓  
+Severity-Based Scoring  
+↓  
+Risk Classification  
+↓  
+Terminal Output / Reporting  
 
-        ul {
-            margin-left: 20px;
-        }
+</div>
 
-        .pipeline {
-            background-color: #161b22;
-            border-left: 4px solid #58a6ff;
-            padding: 15px;
-            margin-top: 15px;
-        }
-    </style>
-</head>
+---
 
-<body>
+## Structured Findings Model
 
-    <h1>Project GateKeeper Architecture</h1>
+GateKeeper standardizes security detections using a centralized structured findings model.
 
-    <div class="section">
-        <h2>Overview</h2>
-
-        <p>
-            Project GateKeeper is a modular API security analysis framework
-            designed to combine deterministic security validation with structured
-            risk analysis and extensible intelligent detection capabilities.
-        </p>
-
-        <p>
-            The framework blends traditional API testing methodologies with
-            lightweight security analysis to identify vulnerabilities,
-            misconfigurations, information leakage, and sensitive data exposure
-            within API responses.
-        </p>
-    </div>
-
-    <div class="section">
-        <h2>Detection Pipeline</h2>
-
-        <div class="pipeline">
-            API Response<br>
-            ↓<br>
-            Security Analysis<br>
-            ↓<br>
-            Structured Findings Generation<br>
-            ↓<br>
-            Severity-Based Scoring<br>
-            ↓<br>
-            Risk Classification<br>
-            ↓<br>
-            Terminal Output / Reporting
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>Structured Findings Model</h2>
-
-        <p>
-            GateKeeper standardizes security detections using a centralized
-            structured findings model.
-        </p>
-
-<pre>
+```python
 {
     "finding": "Information Leakage",
     "severity": "MEDIUM",
     "details": "Server header exposed: cloudflare"
 }
-</pre>
+```
 
-        <p>
-            This architecture allows:
-        </p>
+This architecture enables:
 
-        <ul>
-            <li>Centralized severity scoring</li>
-            <li>Consistent reporting output</li>
-            <li>Future AI-assisted analysis integration</li>
-            <li>Structured JSON exports</li>
-            <li>Scalable detection expansion</li>
-        </ul>
-    </div>
+- Centralized severity scoring
+- Consistent reporting output
+- Structured JSON exports
+- Future AI-assisted analysis integration
+- Scalable detection expansion
 
-    <div class="section">
-        <h2>Scoring Engine</h2>
+---
 
-        <p>
-            GateKeeper uses a weighted severity scoring engine to calculate
-            overall API security posture.
-        </p>
+## Scoring Engine
 
-        <ul>
-            <li><span class="highlight">LOW</span> - Minor security concerns</li>
-            <li><span class="highlight">MEDIUM</span> - Moderate risk findings present</li>
-            <li><span class="highlight">HIGH</span> - Significant security weaknesses detected</li>
-            <li><span class="highlight">CRITICAL</span> - Severe exposure or exploitation risk</li>
-        </ul>
+GateKeeper uses a weighted severity scoring engine to calculate overall API security posture.
 
-        <p>
-            Risk scores are dynamically calculated based on structured finding
-            severity and detection frequency.
-        </p>
-    </div>
+| Severity | Description |
+|---|---|
+| LOW | Minor security concerns |
+| MEDIUM | Moderate risk findings present |
+| HIGH | Significant security weaknesses detected |
+| CRITICAL | Severe exposure or exploitation risk |
 
-    <div class="section">
-        <h2>Module Responsibilities</h2>
+Risk scores are dynamically calculated based on structured finding severity and detection frequency.
 
-        <ul>
-            <li><code>security.py</code> - Core detection and validation logic</li>
-            <li><code>output.py</code> - Terminal formatting and rendering</li>
-            <li><code>token_analysis.py</code> - JWT and token anomaly analysis</li>
-            <li><code>test_endpoints.py</code> - Endpoint execution orchestration</li>
-        </ul>
-    </div>
+---
 
-    <div class="section">
-        <h2>Future Roadmap</h2>
+## Module Responsibilities
 
-        <ul>
-            <li>AI-assisted finding correlation</li>
-            <li>Advanced attack pattern recognition</li>
-            <li>OWASP API Top 10 coverage expansion</li>
-            <li>Enhanced reporting and dashboards</li>
-            <li>CI/CD integration pipelines</li>
-            <li>Config-driven rule management</li>
-            <li>Intelligent anomaly detection</li>
-        </ul>
-    </div>
+| Module | Responsibility |
+|---|---|
+| `security.py` | Core detection and validation logic |
+| `output.py` | Terminal formatting and rendering |
+| `token_analysis.py` | JWT and token anomaly analysis |
+| `test_endpoints.py` | Endpoint execution orchestration |
 
-</body>
-</html>
+---
+
+## Current Detection Capabilities
+
+### API Validation
+- Endpoint testing
+- HTTP response validation
+- Expected/invalid endpoint handling
+
+### Information Leakage Detection
+- Server header exposure
+- X-Powered-By detection
+- Header disclosure analysis
+
+### Security Header Validation
+- Missing security header detection
+- Misconfigured header analysis
+- Header strength validation
+
+### Token Analysis
+- JWT structure validation
+- Token anomaly detection
+- Length and entropy analysis
+
+### Sensitive Data Exposure
+- Password detection
+- Token exposure detection
+- Internal field discovery
+- Sensitive response analysis
+
+---
+
+## Future Roadmap
+
+Planned future enhancements include:
+
+- AI-assisted finding correlation
+- Advanced attack pattern recognition
+- OWASP API Top 10 coverage expansion
+- Enhanced reporting dashboards
+- CI/CD integration pipelines
+- Config-driven rule management
+- Intelligent anomaly detection
+
+---
+
+## Long-Term Vision
+
+GateKeeper is designed to evolve beyond lightweight API security testing into a scalable intelligent security analysis platform capable of combining deterministic validation with future AI-assisted security reasoning.
