@@ -104,6 +104,21 @@ Risk scores are dynamically calculated based on structured finding severity and 
 - Internal field discovery
 - Sensitive response analysis
 
+## Trust-Boundary Validation
+
+GateKeeper includes trust-boundary validation capabilities designed to identify endpoints that improperly allow unauthorized access.
+
+Current capabilities include:
+- Unauthorized access detection
+- Missing authentication analysis
+- HIGH severity structured findings generation
+
+This architecture establishes the foundation for future:
+- Role-based access validation
+- Behavioral access analysis
+- Adversarial API security testing
+- AI-assisted trust modeling (Heimdal roadmap)
+
 ---
 
 ## Future Roadmap
