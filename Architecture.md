@@ -104,6 +104,12 @@ Risk scores are dynamically calculated based on structured finding severity and 
 - Internal field discovery
 - Sensitive response analysis
 
+### Authorization Awareness
+- Protected endpoint classification
+- Contextual authorization validation scaffolding
+- Secure trust-boundary evaluation
+- Unauthorized access detection architecture
+
 ## Trust-Boundary Validation
 
 GateKeeper includes trust-boundary validation capabilities designed to identify endpoints that improperly allow unauthorized access.
