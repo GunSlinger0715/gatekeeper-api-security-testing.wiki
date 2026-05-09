@@ -125,6 +125,59 @@ This architecture establishes the foundation for future:
 - Adversarial API security testing
 - AI-assisted trust modeling (Heimdal roadmap)
 
+## Response Intelligence Evolution
+
+GateKeeper’s transition from placeholder API environments to HTTPBin introduced a major architectural evolution in how the framework processes and validates endpoint responses.
+
+Early GateKeeper testing relied on environments such as JSONPlaceholder and DummyJSON, which provided predictable JSON schemas and simplified endpoint behavior. These environments were effective for establishing foundational capabilities such as endpoint validation, structured findings generation, security scoring, and response analysis workflows.
+
+As GateKeeper evolved toward contextual trust-boundary validation and more realistic response behavior analysis, the framework was migrated to HTTPBin.
+
+The HTTPBin integration effort revealed an important architectural limitation within the original validation logic.
+
+GateKeeper initially assumed that all endpoint responses would follow similar JSON schema structures. Earlier functional assertions expected response objects to contain predefined keys such as:
+
+```python
+assert data["id"] == 1
+
+However, HTTPBin returned an entirely different JSON structure:
+
+```json
+{
+  "slideshow": {
+    ...
+  }
+}
+
+This discovery highlighted the need for schema-aware validation and adaptive response intelligence within the framework.
+
+The platform was subsequently refined to validate actual expected response structures instead of relying on hardcoded placeholder API assumptions.
+
+Updated validation logic evolved toward:
+
+assert "slideshow" in data
+
+This architectural milestone introduced several important long-term design considerations for GateKeeper, including:
+
+Schema-aware endpoint validation
+Dynamic response structure handling
+Adaptive parser logic
+Content-type awareness
+Trust-aware response classification
+Graceful handling of unexpected response formats
+
+Future GateKeeper development will continue evolving toward intelligent response analysis capable of dynamically identifying and handling:
+
+JSON responses
+HTML responses
+Plain-text responses
+XML responses
+Redirect behavior
+Unsupported or anomalous content types
+
+This progression reflects GateKeeper’s ongoing evolution from basic endpoint validation toward resilient, context-aware API security analysis architecture.
+
+
 ---
 
 ## Future Roadmap
