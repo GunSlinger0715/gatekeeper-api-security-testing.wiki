@@ -139,6 +139,7 @@ GateKeeper initially assumed that all endpoint responses would follow similar JS
 
 ```python
 assert data["id"] == 1
+```
 
 However, HTTPBin returned an entirely different JSON structure:
 
@@ -148,6 +149,7 @@ However, HTTPBin returned an entirely different JSON structure:
     ...
   }
 }
+```
 
 This discovery highlighted the need for schema-aware validation and adaptive response intelligence within the framework.
 
@@ -155,25 +157,27 @@ The platform was subsequently refined to validate actual expected response struc
 
 Updated validation logic evolved toward:
 
+```python
 assert "slideshow" in data
+```
 
 This architectural milestone introduced several important long-term design considerations for GateKeeper, including:
 
-Schema-aware endpoint validation
-Dynamic response structure handling
-Adaptive parser logic
-Content-type awareness
-Trust-aware response classification
-Graceful handling of unexpected response formats
+- Schema-aware endpoint validation
+- Dynamic response structure handling
+- Adaptive parser logic
+- Content-type awareness
+- Trust-aware response classification
+- Graceful handling of unexpected response formats
 
 Future GateKeeper development will continue evolving toward intelligent response analysis capable of dynamically identifying and handling:
 
-JSON responses
-HTML responses
-Plain-text responses
-XML responses
-Redirect behavior
-Unsupported or anomalous content types
+- JSON responses
+- HTML responses
+- Plain-text responses
+- XML responses
+- Redirect behavior
+- Unsupported or anomalous content types
 
 This progression reflects GateKeeper’s ongoing evolution from basic endpoint validation toward resilient, context-aware API security analysis architecture.
 
