@@ -184,6 +184,59 @@ GateKeeper can be integrated into CI/CD pipelines to enforce <strong>pre-deploym
 
 <hr>
 
+<h3>✅ Continuous Integration Validation</h3>
+
+<p>
+GateKeeper now includes automated <strong>GitHub Actions Continuous Integration (CI)</strong> validation.
+</p>
+
+<p>
+Every push and pull request to the <code>main</code> branch automatically triggers:
+</p>
+
+<ul>
+  <li>📦 Dependency installation</li>
+  <li>🧪 Automated pytest execution</li>
+  <li>🌐 Clean Ubuntu environment validation</li>
+  <li>🔄 Regression and architecture stability checks</li>
+</ul>
+
+<p>
+This process helps ensure:
+</p>
+
+<ul>
+  <li>Consistent behavior across environments</li>
+  <li>Reduced regression risk during architectural evolution</li>
+  <li>Portable and reproducible execution</li>
+  <li>Stable modular development workflows</li>
+</ul>
+
+<p>
+The CI workflow is defined in:
+</p>
+
+<pre>
+.github/workflows/python-tests.yml
+</pre>
+
+<p>
+This represents an important evolution in GateKeeper's engineering maturity by introducing automated validation directly into the development lifecycle.
+</p>
+
+<p>
+<strong>Engineering Philosophy:</strong>
+</p>
+
+<blockquote>
+From Validation to Intelligence.<br>
+From GateKeeper to Heimdall.
+</blockquote>
+
+<hr>
+
+<hr>
+
 <h3>⚙️ GitHub Actions Example</h3>
 
 <pre>
