@@ -67,6 +67,123 @@ downstream orchestration layers.
 
 <hr>
 
+<hr>
+
+<h2>🐞 Bug Investigation & Resolution Process</h2>
+
+<p>
+Project GateKeeper and Heimdall follow a structured debugging and
+validation workflow to ensure architectural consistency, execution
+stability, and repeatable engineering practices.
+</p>
+
+<hr>
+
+<h3>📋 Bug Investigation Template</h3>
+
+<ul>
+  <li><strong>Date Identified:</strong></li>
+  <li><strong>Subsystem:</strong></li>
+  <li><strong>Issue Summary:</strong></li>
+  <li><strong>Observed Behavior:</strong></li>
+  <li><strong>Expected Behavior:</strong></li>
+  <li><strong>Root Cause Analysis:</strong></li>
+  <li><strong>Resolution Applied:</strong></li>
+  <li><strong>Validation Performed:</strong></li>
+  <li><strong>CI/CD Verification:</strong></li>
+  <li><strong>Lessons Learned:</strong></li>
+</ul>
+
+<hr>
+
+<h3>🧠 Engineering Philosophy</h3>
+
+<p>
+Bug resolution efforts prioritize controlled subsystem evolution,
+minimal architectural disruption, incremental validation, and
+structured intelligence consistency across the platform.
+</p>
+
+<hr>
+
+<h3>📝 Defect Documentation Standard</h3>
+
+<p>
+All defects and architectural issues discovered during the evolution of
+Project GateKeeper and Heimdall should follow a structured reporting format
+to ensure reproducibility, debugging efficiency, and consistent engineering
+communication.
+</p>
+
+<hr>
+
+<h3>📋 Bug Report Template</h3>
+
+<ul>
+  <li>
+    <strong>Title:</strong><br>
+    Brief description of the issue.
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Summary:</strong><br>
+    Concise explanation of the issue in 3–5 sentences describing the observed behavior and impact.
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Preconditions:</strong><br>
+    Required setup information including:
+    <ul>
+      <li>Environment</li>
+      <li>Application version</li>
+      <li>Test data</li>
+      <li>User accounts / credentials</li>
+      <li>API endpoint configuration</li>
+    </ul>
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Steps To Reproduce:</strong><br>
+    Detailed sequence of actions required to reproduce the issue consistently.
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Observed Behavior:</strong><br>
+    Description of what is currently happening.
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Expected Behavior:</strong><br>
+    Description of what should occur instead.
+  </li>
+
+  <br>
+
+  <li>
+    <strong>Evidence:</strong><br>
+    Supporting debugging materials such as:
+    <ul>
+      <li>Screenshots</li>
+      <li>Logs</li>
+      <li>Terminal output</li>
+      <li>Video recordings</li>
+      <li>CI/CD failure output</li>
+    </ul>
+  </li>
+</ul>
+
+<hr>
+
 <h2>🚀 Long-Term Goal</h2>
 
 <p>
