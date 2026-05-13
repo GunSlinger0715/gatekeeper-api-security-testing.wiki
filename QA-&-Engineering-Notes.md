@@ -67,8 +67,6 @@ downstream orchestration layers.
 
 <hr>
 
-<hr>
-
 <h2>🐞 Bug Investigation & Resolution Process</h2>
 
 <p>
