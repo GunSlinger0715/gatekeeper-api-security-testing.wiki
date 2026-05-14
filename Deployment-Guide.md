@@ -235,7 +235,6 @@ From GateKeeper to Heimdall.
 
 <hr>
 
-<hr>
 
 <h3>⚙️ GitHub Actions Example</h3>
 
