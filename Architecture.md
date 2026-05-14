@@ -2,7 +2,7 @@
 
 ## Overview
 
-Project GateKeeper is a modular API security analysis framework designed to combine deterministic security validation with structured risk analysis and extensible intelligent detection capabilities.
+Project GateKeeper is a modular API security analysis framework designed to combine deterministic security validation with structured risk analysis and extensible structured detection capabilities.
 
 The framework blends traditional API testing methodologies with lightweight security analysis to identify vulnerabilities, misconfigurations, information leakage, and sensitive data exposure within API responses.
 
@@ -18,9 +18,9 @@ Security Analysis
 ↓  
 Structured Findings Generation  
 ↓  
-Severity-Based Scoring  
+Security Posture Scoring  
 ↓  
-Risk Classification  
+Structured Reporting  
 ↓  
 Terminal Output / Reporting  
 
@@ -45,14 +45,14 @@ This architecture enables:
 - Centralized severity scoring
 - Consistent reporting output
 - Structured JSON exports
-- Future AI-assisted analysis integration
+- Future assisted-analysis integration
 - Scalable detection expansion
 
 ---
 
 ## Scoring Engine
 
-GateKeeper uses a weighted severity scoring engine to calculate overall API security posture.
+GateKeeper uses weighted, structured findings severity to calculate overall API security posture and reporting intelligence.
 
 | Severity | Description |
 |---|---|
@@ -70,7 +70,7 @@ Risk scores are dynamically calculated based on structured finding severity and 
 | Module | Responsibility |
 |---|---|
 | `security.py` | Core detection and validation logic |
-| `output.py` | Terminal formatting and rendering |
+| `output.py` | Structured findings presentation, posture scoring, and reporting orchestration |
 | `token_analysis.py` | JWT and token anomaly analysis |
 | `test_endpoints.py` | Endpoint execution orchestration |
 
@@ -123,7 +123,7 @@ This architecture establishes the foundation for future:
 - Role-based access validation
 - Behavioral access analysis
 - Adversarial API security testing
-- AI-assisted trust modeling (Heimdal roadmap)
+- Future trust-aware analysis expansion (Heimdal roadmap)
 
 ## Response Intelligence Evolution
 
@@ -188,7 +188,7 @@ This progression reflects GateKeeper’s ongoing evolution from basic endpoint v
 
 Planned future enhancements include:
 
-- AI-assisted finding correlation
+- Assisted finding correlation and intelligence aggregation
 - Advanced attack pattern recognition
 - OWASP API Top 10 coverage expansion
 - Enhanced reporting dashboards
@@ -200,4 +200,4 @@ Planned future enhancements include:
 
 ## Long-Term Vision
 
-GateKeeper is designed to evolve beyond lightweight API security testing into a scalable intelligent security analysis platform capable of combining deterministic validation with future AI-assisted security reasoning.
+GateKeeper is designed to evolve beyond lightweight API security testing into a scalable intelligent security analysis platform capable of combining deterministic validation with future-assisted security correlation and adaptive analysis workflows.
