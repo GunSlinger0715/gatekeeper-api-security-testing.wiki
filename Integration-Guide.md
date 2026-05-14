@@ -12,7 +12,7 @@ Project GateKeeper is designed to integrate seamlessly into modern <strong>QA, D
 
 <ul>
   <li>Test APIs against real endpoints</li>
-  <li>Detect security risks early</li>
+  <li>Detect security findings early</li>
   <li>Integrate security checks into automated workflows</li>
 </ul>
 
@@ -72,7 +72,7 @@ Run GateKeeper Tests
    ↓
 Analyze API Responses
    ↓
-Generate Risk Score
+Generate Security Posture Score
    ↓
 ✔ Pass → Continue Deployment
 ❌ Fail → Block Deployment
@@ -105,7 +105,7 @@ jobs:
 
       - name: Run GateKeeper
         env:
-          BASE_URL: https://dummyjson.com
+          BASE_URL: httpbin.org
         run: pytest tests/ -v
 </pre>
 
@@ -120,7 +120,7 @@ GateKeeper can act as a <strong>deployment gate</strong> based on risk scoring.
 <h3>Example Logic</h3>
 
 <pre>
-if risk_score >= 75:
+if security_posture_score <= 40:
     exit(1)
 </pre>
 
@@ -136,7 +136,7 @@ if risk_score >= 75:
 3. CI/CD pipeline is triggered
 4. GateKeeper runs security tests
 5. Sensitive data or issues are detected
-6. Risk score is calculated
+6. Security posture score is calculated
 </pre>
 
 <p><strong>👉 If critical:</strong><br>
@@ -165,5 +165,5 @@ Deployment continues</p>
   <li>Use environment variables for configuration</li>
   <li>Store JSON reports for auditing</li>
   <li>Combine with functional API testing</li>
-  <li>Adjust risk thresholds based on team needs</li>
+  <li>Adjust security posture enforcement thresholds based on team requirements</li>
 </ul>
