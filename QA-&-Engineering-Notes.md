@@ -24,6 +24,7 @@ security engineering knowledge base.
   <li>Structured intelligence architecture</li>
   <li>Subsystem orchestration behavior</li>
   <li>CI/CD validation workflow</li>
+  <li>Regression prevention methodology</li>
   <li>Debugging discoveries</li>
   <li>Trust-boundary reasoning</li>
   <li>API security analysis methodology</li>
@@ -98,7 +99,7 @@ stability, and repeatable engineering practices.
 
 <p>
 Bug resolution efforts prioritize controlled subsystem evolution,
-minimal architectural disruption, incremental validation, and
+controlled architectural evolution, incremental validation, and
 structured intelligence consistency across the platform.
 </p>
 
