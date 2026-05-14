@@ -35,7 +35,7 @@ Receive API Response
   - Header Validation
   - Information Leakage Detection
       ↓
-[ Risk Scoring Engine ]
+[ Security Posture Scoring ]
       ↓
 [ Output ]
   - Terminal Report
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 <p>Set the target API:</p>
 
 <pre>
-export BASE_URL=https://dummyjson.com
+export BASE_URL=https://httpbin.org
 </pre>
 
 <hr>
@@ -144,8 +144,8 @@ pytest tests/ -v
 <p>Run GateKeeper against a live API:</p>
 
 <pre>
-export BASE_URL=https://dummyjson.com
-pytest tests/test_api_security.py
+export BASE_URL=https://httpbin.org
+pytest tests/ -v
 </pre>
 
 <hr>
@@ -262,7 +262,7 @@ jobs:
 
       - name: Run GateKeeper Tests
         env:
-          BASE_URL: https://dummyjson.com
+          BASE_URL: https://httpbin.org
         run: pytest tests/ -v
 </pre>
 
@@ -277,42 +277,19 @@ GateKeeper can be configured to <strong>block deployments</strong> when critical
 <h3>🔐 Example Logic</h3>
 
 <pre>
-if risk_score >= 75:
-    print("CRITICAL RISK DETECTED - BLOCKING DEPLOYMENT")
+if security_posture_score <= 40:
+    print("CRITICAL SECURITY POSTURE DETECTED - BLOCKING DEPLOYMENT")
     exit(1)
 </pre>
 
 <hr>
 
-<h2>📊 Risk Thresholds</h2>
+<h2>📊 Scoring Interpretation</h2>
 
-<table>
-  <tr>
-    <th>Score Range</th>
-    <th>Risk Level</th>
-    <th>Action</th>
-  </tr>
-  <tr>
-    <td>0–25</td>
-    <td>LOW</td>
-    <td>Allow</td>
-  </tr>
-  <tr>
-    <td>26–50</td>
-    <td>MEDIUM</td>
-    <td>Review</td>
-  </tr>
-  <tr>
-    <td>51–75</td>
-    <td>HIGH</td>
-    <td>Warning</td>
-  </tr>
-  <tr>
-    <td>76+</td>
-    <td>CRITICAL</td>
-    <td>Block Deployment</td>
-  </tr>
-</table>
+<p>
+GateKeeper currently uses a weighted security posture scoring model based on structured findings severity and endpoint analysis results.
+Scoring thresholds and deployment enforcement policies are actively evolving as the framework architecture matures.
+</p>
 
 <hr>
 
