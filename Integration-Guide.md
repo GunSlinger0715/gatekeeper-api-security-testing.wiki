@@ -105,7 +105,7 @@ jobs:
 
       - name: Run GateKeeper
         env:
-          BASE_URL: httpbin.org
+          BASE_URL: https://httpbin.org
         run: pytest tests/ -v
 </pre>
 
@@ -114,7 +114,7 @@ jobs:
 <h2>🚦 Security Gate Enforcement</h2>
 
 <p>
-GateKeeper can act as a <strong>deployment gate</strong> based on risk scoring.
+GateKeeper can act as a <strong>deployment gate</strong> based on security posture scoring and structured findings analysis.
 </p>
 
 <h3>Example Logic</h3>
