@@ -1,3 +1,8 @@
+ment
+posture-scoring consistency
+
+ALL integrated into the correct sections cleanly.
+
 <h2>🛡️ Project GateKeeper</h2>
 
 <hr>
@@ -5,8 +10,8 @@
 <h2>🔐 Overview</h2>
 
 <p>
-GateKeeper is an API security testing framework designed to evaluate REST endpoints for common security weaknesses.
-It combines <strong>functional validation</strong> with <strong>security analysis</strong> to provide actionable insights into API risk posture.
+GateKeeper is a modular API security analysis framework designed to evaluate REST endpoints for common security weaknesses.
+It combines <strong>functional validation</strong> with <strong>structured security analysis</strong> to provide actionable insights into API security posture.
 </p>
 
 <p>The framework performs automated checks for:</p>
@@ -15,11 +20,12 @@ It combines <strong>functional validation</strong> with <strong>security analysi
   <li>Data exposure</li>
   <li>Information leakage</li>
   <li>Security header integrity</li>
-  <li>Risk-based scoring and reporting</li>
+  <li>Header strength validation</li>
+  <li>Security posture scoring and reporting</li>
 </ul>
 
 <p>
-GateKeeper produces both <strong>human-readable console output</strong> and <strong>structured JSON results</strong> for further analysis.
+GateKeeper produces both <strong>human-readable console output</strong> and <strong>structured JSON findings</strong> for further analysis and future intelligence correlation workflows.
 </p>
 
 <hr>
@@ -28,19 +34,44 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <ul>
   <li>Identify security misconfigurations in API responses</li>
-  <li>Detect potential data exposure and leakage risks</li>
+  <li>Detect potential data exposure and information leakage risks</li>
   <li>Enforce best practices for HTTP security headers</li>
-  <li>Provide a standardized risk scoring model</li>
-  <li>Enable extensible security testing for future enhancements</li>
+  <li>Provide a standardized security posture scoring model</li>
+  <li>Enable extensible structured security testing for future enhancements</li>
 </ul>
 
 <hr>
 
 <h2>🧱 Architecture</h2>
 
-<p>GateKeeper follows a modular design:</p>
+<p>GateKeeper follows a modular subsystem-oriented architecture:</p>
 
 <img src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" alt="GateKeeper Architecture" width="800">
+
+<hr>
+
+<h3>📦 Structured Findings Model</h3>
+
+<p>
+GateKeeper uses a centralized structured findings model to preserve consistent security intelligence across subsystems.
+Each finding includes:
+</p>
+
+<ul>
+  <li><strong>finding</strong> — classification of the issue</li>
+  <li><strong>severity</strong> — weighted risk level</li>
+  <li><strong>details</strong> — contextual evidence and analysis details</li>
+</ul>
+
+<p>This architecture enables:</p>
+
+<ul>
+  <li>Consistent scoring</li>
+  <li>Structured reporting</li>
+  <li>Subsystem trust propagation</li>
+  <li>Scalable detection expansion</li>
+  <li>Future intelligence correlation workflows</li>
+</ul>
 
 <hr>
 
@@ -49,16 +80,18 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 <ul>
   <li>
     <strong>tests/</strong><br>
-    Executes API calls and triggers security checks
+    Executes API requests and triggers structured security analysis workflows
   </li>
 
   <li>
     <strong>security.py</strong><br>
-    Contains detection logic:
+    Contains structured security analysis logic including:
     <ul>
-      <li>Data exposure checks</li>
-      <li>Information leakage checks</li>
-      <li>Header validation</li>
+      <li>Data exposure analysis</li>
+      <li>Information leakage analysis</li>
+      <li>Security header validation</li>
+      <li>Header strength analysis</li>
+      <li>Trust-boundary validation</li>
     </ul>
   </li>
 
@@ -66,10 +99,11 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
     <strong>output.py</strong><br>
     Handles:
     <ul>
-      <li>Console output (color-coded)</li>
-      <li>Risk scoring</li>
-      <li>Summary reporting</li>
-      <li>JSON export</li>
+      <li>Structured findings presentation</li>
+      <li>Security posture scoring</li>
+      <li>Console reporting</li>
+      <li>Summary aggregation</li>
+      <li>JSON export support</li>
     </ul>
   </li>
 </ul>
@@ -94,7 +128,8 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 <hr>
 
 <h3>3. Security Header Integrity</h3>
-<p>Validates presence and configuration of key headers:</p>
+
+<p>Validates presence, configuration, and strength of key security headers:</p>
 
 <ul>
   <li>Strict-Transport-Security</li>
@@ -109,7 +144,7 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <h2>📊 Scoring System</h2>
 
-<p>Each endpoint is evaluated using a risk-based scoring model.</p>
+<p>Each endpoint is evaluated using a security posture scoring model.</p>
 
 <h3>Scoring Logic</h3>
 
@@ -119,11 +154,16 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
     Deductions applied for:
     <ul>
       <li>Missing security headers</li>
-      <li>Information leakage</li>
+      <li>Information leakage findings</li>
       <li>Data exposure findings</li>
+      <li>Header strength weaknesses</li>
     </ul>
   </li>
 </ul>
+
+<p>
+Higher scores indicate a stronger overall security posture.
+</p>
 
 <h3>Risk Levels</h3>
 
@@ -154,10 +194,10 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <ul>
   <li>
-    Color-coded results:
+    Structured findings presentation:
     <ul>
       <li>✅ Green → Pass</li>
-      <li>⚠️ Yellow → Warning</li>
+      <li>⚠️ Yellow → Security Finding</li>
       <li>❌ Red → Failure</li>
     </ul>
   </li>
@@ -167,7 +207,7 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <h3>JSON Export</h3>
 
-<p>GateKeeper exports structured results for automation and auditing:</p>
+<p>GateKeeper exports structured findings for automation, auditing, and future intelligence workflows:</p>
 
 <img src="https://github.com/user-attachments/assets/b902d1c5-ae1f-4000-9762-174595204d24" width="400">
 
@@ -179,7 +219,8 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <h2>🗺️ Development Roadmap</h2>
 
-<h3>Phase 1 — Core Testing ✅</h3>
+<h3>Phase 1 — Core Validation ✅</h3>
+
 <ul>
   <li>Endpoint validation</li>
   <li>Basic response handling</li>
@@ -187,13 +228,17 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <hr>
 
-<h3>Phase 2 — Security Analysis ✅</h3>
+<h3>Phase 2 — Structured Security Analysis ✅</h3>
+
 <ul>
-  <li>Header integrity checks</li>
-  <li>Information leakage detection</li>
-  <li>Risk scoring system</li>
+  <li>Security header integrity checks</li>
+  <li>Header strength validation</li>
+  <li>Information leakage analysis</li>
+  <li>Structured findings architecture</li>
+  <li>Security posture scoring</li>
   <li>Console reporting</li>
   <li>JSON export</li>
+  <li>GitHub Actions CI integration</li>
 </ul>
 
 <hr>
@@ -209,8 +254,10 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
   <li>Social Security Numbers (SSNs)</li>
 </ul>
 
-<p><strong>Priority:</strong> High<br>
-<strong>Dependency:</strong> Builds on Phase 2 detection logic</p>
+<p>
+<strong>Priority:</strong> High<br>
+<strong>Dependency:</strong> Builds on structured findings and analysis workflows
+</p>
 
 <hr>
 
@@ -218,8 +265,10 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <ul>
   <li>HTML report generation (visual dashboard)</li>
-  <li>CI/CD integration (GitHub Actions)</li>
+  <li>CI/CD workflow refinement and regression validation</li>
   <li>Authentication and authorization testing</li>
   <li>Historical result tracking</li>
   <li>Custom rule engine</li>
+  <li>Assisted finding correlation and intelligence aggregation</li>
+  <li>Behavioral API telemetry analysis</li>
 </ul>
