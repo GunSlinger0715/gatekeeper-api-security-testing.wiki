@@ -1,8 +1,3 @@
-ment
-posture-scoring consistency
-
-ALL integrated into the correct sections cleanly.
-
 <h2>🛡️ Project GateKeeper</h2>
 
 <hr>
