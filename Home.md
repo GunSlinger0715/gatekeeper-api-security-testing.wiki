@@ -160,26 +160,12 @@ Each finding includes:
 Higher scores indicate a stronger overall security posture.
 </p>
 
-<h3>Risk Levels</h3>
+<h3>Scoring Interpretation</h3>
 
-<table>
-  <tr>
-    <th>Score Range</th>
-    <th>Risk Level</th>
-  </tr>
-  <tr>
-    <td>80–100</td>
-    <td>LOW RISK</td>
-  </tr>
-  <tr>
-    <td>60–79</td>
-    <td>MEDIUM RISK</td>
-  </tr>
-  <tr>
-    <td>0–59</td>
-    <td>HIGH RISK</td>
-  </tr>
-</table>
+<p>
+GateKeeper currently uses a weighted security posture scoring model based on structured findings severity and endpoint analysis results.
+Scoring thresholds and risk classifications are actively evolving as the framework architecture matures.
+</p>
 
 <hr>
 
