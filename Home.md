@@ -139,26 +139,69 @@ Each finding includes:
 
 <h2>📊 Scoring System</h2>
 
-<p>Each endpoint is evaluated using a security posture scoring model.</p>
+<p>
+Each endpoint is evaluated using a structured security posture scoring model designed to assess overall API security health based on cumulative findings and severity-weighted analysis.
+</p>
 
 <h3>Scoring Logic</h3>
 
 <ul>
   <li>Starting Score: <strong>100</strong></li>
+
   <li>
-    Deductions applied for:
+    Deductions are applied based on:
     <ul>
-      <li>Missing security headers</li>
+      <li>Structured finding severity</li>
       <li>Information leakage findings</li>
-      <li>Data exposure findings</li>
+      <li>Missing security headers</li>
+      <li>Misconfigured security headers</li>
+      <li>Sensitive data exposure findings</li>
+      <li>Token anomaly analysis</li>
       <li>Header strength weaknesses</li>
     </ul>
   </li>
 </ul>
 
 <p>
-Higher scores indicate a stronger overall security posture.
+GateKeeper uses severity-weighted scoring to model overall API security posture.
+Higher scores indicate stronger defensive posture and reduced exposure risk.
 </p>
+
+<hr>
+
+<h3>🛡️ Risk Classification</h3>
+
+<table>
+  <tr>
+    <th>Score Range</th>
+    <th>Risk Level</th>
+    <th>Color</th>
+  </tr>
+
+  <tr>
+    <td>90–100</td>
+    <td>LOW RISK</td>
+    <td>🟩 Green</td>
+  </tr>
+
+  <tr>
+    <td>70–89</td>
+    <td>MEDIUM RISK</td>
+    <td>🟨 Yellow</td>
+  </tr>
+
+  <tr>
+    <td>40–69</td>
+    <td>HIGH RISK</td>
+    <td>🟧 Orange</td>
+  </tr>
+
+  <tr>
+    <td>0–39</td>
+    <td>CRITICAL</td>
+    <td>🟥 Red</td>
+  </tr>
+</table>
 
 <h3>Scoring Interpretation</h3>
 
