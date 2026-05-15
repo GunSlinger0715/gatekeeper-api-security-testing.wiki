@@ -177,9 +177,10 @@ Scoring thresholds and risk classifications are actively evolving as the framewo
   <li>
     Structured findings presentation:
     <ul>
-      <li>✅ Green → Pass</li>
-      <li>⚠️ Yellow → Security Finding</li>
-      <li>❌ Red → Failure</li>
+      <li>✅ Green → LOW RISK</li>
+      <li>⚠️ Yellow → MEDIUM RISK</li>
+      <li>🟧 Orange → HIGH RISK</li>
+      <li>❌ Red → CRITICAL</li>
     </ul>
   </li>
 </ul>
