@@ -39,10 +39,36 @@ GateKeeper produces both <strong>human-readable console output</strong> and <str
 
 <h2>🧱 Architecture</h2>
 
-<p>GateKeeper follows a modular subsystem-oriented architecture:</p>
+<p>
+GateKeeper follows a layered modular platform architecture designed around
+specialized security intelligence subsystems, centralized orchestration,
+structured reporting, and scalable findings analysis pipelines.
+</p>
+
+<p>
+The platform separates responsibilities into distinct architectural layers,
+including testing, orchestration, security intelligence, reporting,
+configuration management, and structured export handling.
+</p>
 
 <img src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" alt="GateKeeper Architecture" width="800">
+<br><br>
 
+<h3>🔷 Layered Execution Flow</h3>
+
+<ul>
+  <li><strong>Testing Layer</strong> → Executes validation and security test scenarios against API endpoints.</li>
+  
+  <li><strong>Core Orchestration Layer</strong> → Coordinates request handling, findings aggregation, and subsystem execution flow.</li>
+  
+  <li><strong>Security Intelligence Layer</strong> → Performs exposure analysis, token analysis, header validation, authorization checks, and risk scoring.</li>
+  
+  <li><strong>Reporting Layer</strong> → Renders structured findings, security scores, and exportable analysis results.</li>
+  
+  <li><strong>Configuration Layer</strong> → Centralizes platform settings, environment variables, colors, and protected endpoint configuration.</li>
+  
+  <li><strong>Export / Results Layer</strong> → Produces structured JSON output for reporting, integrations, and future Heimdall visualization support.</li>
+</ul>
 <hr>
 
 <h3>📦 Structured Findings Model</h3>
