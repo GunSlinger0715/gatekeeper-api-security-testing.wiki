@@ -6,6 +6,12 @@ Project GateKeeper is a modular API security analysis framework designed to comb
 
 The framework blends traditional API testing methodologies with lightweight security analysis to identify vulnerabilities, misconfigurations, information leakage, and sensitive data exposure within API responses.
 
+<p>
+GateKeeper follows a layered modular architecture that separates testing,
+security intelligence, orchestration, reporting, and configuration
+management into specialized platform subsystems.
+</p>
+
 ---
 
 ## Detection Pipeline
@@ -69,9 +75,9 @@ Risk scores are dynamically calculated based on structured finding severity and 
 
 | Module | Responsibility |
 |---|---|
-| `security.py` | Core detection and validation logic |
-| `output.py` | Structured findings presentation, posture scoring, and reporting orchestration |
-| `token_analysis.py` | JWT and token anomaly analysis |
+| `security.py` | Security intelligence orchestration including exposure analysis, header validation, authorization analysis, and structured findings generation |
+| `output.py` | Reporting orchestration, structured findings rendering, posture scoring, and export coordination |
+| `token_analysis.py` | Token intelligence subsystem responsible for JWT validation, entropy analysis, token classification, and anomaly detection |
 | `test_endpoints.py` | Endpoint execution orchestration |
 
 ---
