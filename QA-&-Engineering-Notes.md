@@ -18,6 +18,8 @@ security engineering knowledge base.
 
 <h2>📚 Focus Areas</h2>
 
+<li>Layered platform architecture evolution</li>
+
 <ul>
   <li>Execution flow analysis</li>
   <li>Security testing patterns</li>
