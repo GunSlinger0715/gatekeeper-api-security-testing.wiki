@@ -53,8 +53,8 @@ configuration management, and structured export handling.
 
 <img src="https://github.com/user-attachments/assets/7eac559a-0da8-4bc9-acc1-73ee4ee6e9c2" alt="GateKeeper Architecture" width="800">
 <br><br>
-<h3>🔷 Layered Execution Flow</h3>
 
+<h3>🔷 Layered Execution Flow</h3>
 <ul>
   <li><strong>Testing Layer</strong> → Executes validation and security test scenarios against API endpoints.</li>
   
