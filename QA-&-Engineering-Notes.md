@@ -38,7 +38,10 @@ security engineering knowledge base.
 <h2>🛠️ Current Engineering Discoveries</h2>
 
 <h3>🔹 Structured Intelligence Preservation</h3>
-
+<p>
+Security findings should remain structured throughout the analysis pipeline
+instead of being repeatedly flattened into presentation strings.
+</p>
 <h3>🔹 Centralized Intelligence Aggregation</h3>
 
 <p>
@@ -60,10 +63,7 @@ required for future unified reporting, export normalization, recommendation
 generation, and Heimdall visualization integration.
 </p>
 
-<p>
-Security findings should remain structured throughout the analysis pipeline
-instead of being repeatedly flattened into presentation strings.
-</p>
+
 
 <hr>
 
