@@ -39,6 +39,27 @@ security engineering knowledge base.
 
 <h3>🔹 Structured Intelligence Preservation</h3>
 
+<h3>🔹 Centralized Intelligence Aggregation</h3>
+
+<p>
+GateKeeper began evolving toward a centralized findings aggregation
+architecture through the introduction of unified orchestration collection
+via <code>all_findings</code> within the security analysis pipeline.
+</p>
+
+<p>
+This architectural evolution enables multiple independent security
+intelligence subsystems to contribute normalized findings into a
+centralized orchestration stream without disrupting existing reporting,
+scoring, or subsystem rendering behavior.
+</p>
+
+<p>
+The aggregation layer establishes the foundational intelligence pipeline
+required for future unified reporting, export normalization, recommendation
+generation, and Heimdall visualization integration.
+</p>
+
 <p>
 Security findings should remain structured throughout the analysis pipeline
 instead of being repeatedly flattened into presentation strings.
