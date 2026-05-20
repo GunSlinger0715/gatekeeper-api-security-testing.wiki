@@ -36,6 +36,12 @@ Terminal Output / Reporting
 
 ## Structured Findings Model
 
+<p>
+GateKeeper is evolving toward centralized intelligence orchestration,
+allowing multiple security analysis subsystems to contribute normalized
+findings into a unified reporting and scoring pipeline.
+</p>
+
 GateKeeper standardizes security detections using a centralized structured findings model.
 
 ```python
