@@ -5,7 +5,7 @@
 <h2>🔐 Overview</h2>
 
 <p>
-Project GateKeeper is designed to integrate seamlessly into modern <strong>QA, DevOps, and DevSecOps workflows</strong>.
+Project GateKeeper is designed to integrate seamlessly into modern QA, DevOps, DevSecOps, and operational security telemetry workflows.</strong>.
 </p>
 
 <p>It can be used to:</p>
@@ -25,7 +25,17 @@ GateKeeper operates as a <strong>security validation layer</strong> within the s
 </p>
 
 <pre>
-Developer → QA Testing → GateKeeper → CI/CD Pipeline → Deployment
+Developer
+   ↓
+QA / Functional Validation
+   ↓
+GateKeeper Security Orchestration
+   ↓
+Operational Telemetry Aggregation
+   ↓
+CI/CD Risk Evaluation
+   ↓
+Deployment Decision
 </pre>
 
 <hr>
@@ -70,13 +80,44 @@ CI Pipeline Triggered
    ↓
 Run GateKeeper Tests
    ↓
+Execute Endpoint Validation
+   ↓
 Analyze API Responses
    ↓
-Generate Security Posture Score
+Generate Structured Findings
+   ↓
+Calculate Security Posture Scores
+   ↓
+Aggregate Operational Telemetry
+   ↓
+Generate Execution-State Summary
    ↓
 ✔ Pass → Continue Deployment
 ❌ Fail → Block Deployment
 </pre>
+
+<h2>🧠 Operational Telemetry Integration</h2>
+
+<p>
+GateKeeper now includes centralized operational telemetry orchestration designed to aggregate execution-state intelligence across security validation workflows.
+</p>
+
+<p>
+The telemetry subsystem enables integration pipelines to evaluate:
+</p>
+
+<ul>
+  <li>Endpoint execution stability</li>
+  <li>Timeout resilience</li>
+  <li>Success / failure ratios</li>
+  <li>Aggregated security posture scoring</li>
+  <li>Risk-level correlation</li>
+  <li>Platform-wide operational stability</li>
+</ul>
+
+<p>
+This architecture establishes the foundation for future telemetry dashboards, historical execution analysis, anomaly detection, and Heimdall operational visualization workflows.
+</p>
 
 <hr>
 
@@ -114,7 +155,7 @@ jobs:
 <h2>🚦 Security Gate Enforcement</h2>
 
 <p>
-GateKeeper can act as a <strong>deployment gate</strong> based on security posture scoring and structured findings analysis.
+GateKeeper can act as a <strong>deployment gate</strong> based on aggregated security posture scoring, operational telemetry analysis, execution stability evaluation, and structured findings correlation.
 </p>
 
 <h3>Example Logic</h3>
@@ -137,6 +178,9 @@ if security_posture_score <= 40:
 4. GateKeeper runs security tests
 5. Sensitive data or issues are detected
 6. Security posture score is calculated
+7. Operational telemetry is aggregated
+8. Platform stability is evaluated
+9. Centralized execution summary is generated
 </pre>
 
 <p><strong>👉 If critical:</strong><br>
@@ -154,6 +198,9 @@ Deployment continues</p>
   <li>⚡ Integrates directly into CI/CD workflows</li>
   <li>🚀 Enables shift-left security practices</li>
   <li>🧪 Enhances QA testing with security validation</li>
+  <li>📊 Provides centralized operational execution intelligence</li>
+  <li>🧠 Enables telemetry-driven deployment decisions</li>
+  <li>🔄 Supports future behavioral security analytics</li>
 </ul>
 
 <hr>
@@ -166,4 +213,7 @@ Deployment continues</p>
   <li>Store JSON reports for auditing</li>
   <li>Combine with functional API testing</li>
   <li>Adjust security posture enforcement thresholds based on team requirements</li>
+  <li>Persist telemetry exports for historical correlation</li>
+  <li>Track execution stability trends over time</li>
+  <li>Use telemetry baselines to identify anomalous behavior</li>
 </ul>
