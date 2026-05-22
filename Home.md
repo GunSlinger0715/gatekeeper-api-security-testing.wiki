@@ -46,6 +46,10 @@ structured reporting, and scalable findings analysis pipelines.
 </p>
 
 <p>
+Recent architectural evolution introduced centralized orchestration lifecycle handling and operational telemetry aggregation, enabling GateKeeper to evolve from a traditional testing utility into an explainable security intelligence platform.
+</p>
+
+<p>
 The platform separates responsibilities into distinct architectural layers,
 including testing, orchestration, security intelligence, reporting,
 configuration management, and structured export handling.
@@ -236,6 +240,42 @@ Scoring thresholds and risk classifications are actively evolving as the framewo
 
 <hr>
 
+<h2>📡 Operational Telemetry Engine</h2>
+
+<p>
+GateKeeper now includes a centralized operational telemetry system designed to aggregate, summarize, and evaluate API security execution behavior across test runs.
+</p>
+
+<p>
+The telemetry engine enables GateKeeper to transition from isolated endpoint validation into platform-level operational intelligence and execution-state awareness.
+</p>
+
+<h3>Current Telemetry Capabilities</h3>
+
+<ul>
+  <li>Centralized execution aggregation</li>
+  <li>Endpoint execution tracking</li>
+  <li>Success / failure telemetry</li>
+  <li>Timeout detection and resilience tracking</li>
+  <li>Security score aggregation</li>
+  <li>Risk-level classification aggregation</li>
+  <li>System stability evaluation</li>
+  <li>Structured operational reporting</li>
+</ul>
+
+<h3>Operational Summary Output</h3>
+
+<p>
+GateKeeper now produces a centralized operational execution summary at the conclusion of security analysis workflows.
+This allows operators to evaluate overall platform execution health rather than relying solely on isolated endpoint findings.
+</p>
+
+<img width="1048" height="1345" alt="Screenshot 2026-05-22 114756" src="https://github.com/user-attachments/assets/29dae33b-8d88-4b16-b010-b951a79c05e9" />
+
+<p>
+The telemetry architecture is designed to support future behavioral analysis, historical correlation, execution baselining, and Heimdall visualization workflows.
+</p>
+
 <h2>🖥️ Output & Reporting</h2>
 
 <h3>Console Output</h3>
@@ -256,11 +296,17 @@ Scoring thresholds and risk classifications are actively evolving as the framewo
 
 <h3>JSON Export</h3>
 
-<p>GateKeeper exports structured findings for automation, auditing, and future intelligence workflows:</p>
+<p>
+GateKeeper exports structured operational telemetry and security analysis data for automation, auditing, orchestration workflows, and future intelligence-driven analysis pipelines.
+</p>
 
 <img src="https://github.com/user-attachments/assets/b902d1c5-ae1f-4000-9762-174595204d24" width="400">
 
 <p><strong>Example:</strong></p>
+
+<p>
+The export architecture now supports centralized operational summary metrics, risk aggregation, and future execution-state intelligence workflows.
+</p>
 
 <img src="https://github.com/user-attachments/assets/9c120bb9-a9a8-4a5d-9068-f3e998db353b" width="400">
 
@@ -320,4 +366,10 @@ Scoring thresholds and risk classifications are actively evolving as the framewo
   <li>Custom rule engine</li>
   <li>Assisted finding correlation and intelligence aggregation</li>
   <li>Behavioral API telemetry analysis</li>
+  <li>Operational telemetry dashboards</li>
+  <li>Execution history correlation</li>
+  <li>Behavioral anomaly detection</li>
+  <li>Heimdall visualization engine</li>
+  <li>Platform-wide execution baselining</li>
+  <li>Adaptive risk intelligence modeling</li>
 </ul>
