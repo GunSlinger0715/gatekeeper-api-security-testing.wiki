@@ -31,11 +31,53 @@ security engineering knowledge base.
   <li>Debugging discoveries</li>
   <li>Trust-boundary reasoning</li>
   <li>API security analysis methodology</li>
+  <li>Operational telemetry orchestration</li>
+  <li>Execution-state intelligence aggregation</li>
+  <li>Behavioral telemetry baselining</li>
+  <li>Operational stability classification</li>
+  <li>Telemetry-driven deployment intelligence</li>
 </ul>
 
 <hr>
 
 <h2>🛠️ Current Engineering Discoveries</h2>
+
+<h3>🔹 Operational Telemetry Evolution</h3>
+
+<p>
+GateKeeper evolved beyond isolated endpoint security analysis through the
+introduction of centralized operational telemetry orchestration and
+execution-state intelligence aggregation.
+</p>
+
+<p>
+This architectural transition established a unified telemetry pipeline
+capable of correlating endpoint execution behavior, timeout resilience,
+security posture scoring, operational stability classification, and
+structured execution-state reporting across the platform.
+</p>
+
+<p>
+The telemetry architecture introduced several foundational operational
+capabilities including:
+</p>
+
+<ul>
+  <li>Endpoint execution aggregation</li>
+  <li>Success / failure correlation</li>
+  <li>Timeout tracking</li>
+  <li>Risk-level aggregation</li>
+  <li>Centralized operational summaries</li>
+  <li>Platform stability evaluation</li>
+  <li>Structured telemetry serialization</li>
+</ul>
+
+<p>
+This evolution marked an important architectural transition from isolated
+security validation toward operational security intelligence orchestration.
+</p>
+
+<hr>
 
 <h3>🔹 Structured Intelligence Preservation</h3>
 <p>
@@ -82,12 +124,87 @@ analysis during security-engineering development.
 
 <hr>
 
+<h3>🔹 Operational Summary Orchestration</h3>
+
+<p>
+GateKeeper introduced centralized operational summary rendering to
+aggregate execution-state telemetry across multiple endpoint analysis
+workflows.
+</p>
+
+<p>
+This orchestration model eliminated fragmented reporting behavior and
+enabled unified execution-state visibility including:
+</p>
+
+<ul>
+  <li>Aggregated endpoint counts</li>
+  <li>Success / failure telemetry</li>
+  <li>Risk posture aggregation</li>
+  <li>Timeout resilience visibility</li>
+  <li>Operational stability classification</li>
+</ul>
+
+<p>
+The operational summary architecture established the foundational
+telemetry layer required for future Heimdall visualization workflows,
+historical telemetry correlation, and behavioral execution analysis.
+</p>
+
+<hr>
+
+<p>
+A premature <code>return</code> statement inside
+<code>check_data_exposure()</code> caused sensitive field analysis logic
+to become unreachable, effectively disabling the subsystem silently.
+</p>
+
+<p>
+This reinforced the importance of execution-order inspection and control-flow
+analysis during security-engineering development.
+</p>
+
+<hr>
+
 <h3>🔹 Subsystem Trust Boundaries</h3>
 
 <p>
 Subsystems responsible for generating security intelligence should preserve
 their findings without unnecessary reinterpretation or reconstruction by
 downstream orchestration layers.
+</p>
+
+<hr>
+
+<h3>🔹 Orchestration Lifecycle Awareness</h3>
+
+<p>
+Several debugging investigations reinforced the importance of separating
+subsystem rendering behavior from orchestration lifecycle aggregation.
+</p>
+
+<p>
+This distinction became critical during the evolution of centralized
+telemetry reporting, where duplicated execution rendering and fragmented
+reporting behavior revealed hidden orchestration coupling across multiple
+analysis layers.
+</p>
+
+<p>
+The resolution process established clearer execution boundaries between:
+</p>
+
+<ul>
+  <li>Endpoint analysis execution</li>
+  <li>Subsystem rendering responsibilities</li>
+  <li>Operational telemetry aggregation</li>
+  <li>Final orchestration lifecycle rendering</li>
+</ul>
+
+<p>
+This architectural discovery reinforced the importance of clearly defining
+orchestration responsibilities within distributed telemetry and reporting
+systems as GateKeeper evolved toward operational intelligence workflows.
 </p>
 
 <hr>
@@ -123,8 +240,9 @@ stability, and repeatable engineering practices.
 
 <p>
 Bug resolution efforts prioritize controlled subsystem evolution,
-controlled architectural evolution, incremental validation, and
-structured intelligence consistency across the platform.
+operational telemetry integrity, orchestration stability, incremental
+validation, execution-state consistency, and structured intelligence
+preservation across the platform.
 </p>
 
 <hr>
