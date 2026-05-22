@@ -2,14 +2,12 @@
 
 ## Overview
 
-Project GateKeeper is a modular API security analysis framework designed to combine deterministic security validation with structured risk analysis and extensible structured detection capabilities.
+Project GateKeeper is a modular API security analysis and operational telemetry framework designed to combine deterministic security validation, structured risk analysis, orchestration lifecycle awareness, and extensible intelligence-driven detection capabilities.
 
 The framework blends traditional API testing methodologies with lightweight security analysis to identify vulnerabilities, misconfigurations, information leakage, and sensitive data exposure within API responses.
 
 <p>
-GateKeeper follows a layered modular architecture that separates testing,
-security intelligence, orchestration, reporting, and configuration
-management into specialized platform subsystems.
+GateKeeper follows a layered modular architecture that separates endpoint execution, security intelligence, orchestration lifecycle management, operational telemetry aggregation, reporting, and configuration management into specialized platform subsystems.
 </p>
 
 ---
@@ -18,23 +16,57 @@ management into specialized platform subsystems.
 
 <div style="background-color:#161b22;padding:15px;border-left:4px solid #58a6ff;">
 
-API Response  
+Endpoint Execution  
 ↓  
-Security Analysis  
+Response Intelligence Analysis  
 ↓  
 Structured Findings Generation  
 ↓  
 Security Posture Scoring  
 ↓  
-Structured Reporting  
+Operational Telemetry Aggregation  
 ↓  
-Terminal Output / Reporting  
+Structured Reporting & Serialization  
+↓  
+Terminal Output / Intelligence Rendering  
 
 </div>
 
 ---
 
 ## Structured Findings Model
+
+### Operational Telemetry Architecture
+
+<p>
+GateKeeper now includes centralized operational telemetry orchestration designed to aggregate execution-state intelligence across security analysis workflows.
+</p>
+
+<p>
+The telemetry subsystem enables GateKeeper to evaluate not only isolated endpoint findings, but also platform-wide operational behavior including execution stability, timeout resilience, aggregated risk posture, and security scoring trends.
+</p>
+
+### Current Telemetry Responsibilities
+
+- Endpoint execution aggregation
+- Success / failure classification
+- Timeout tracking
+- Security score aggregation
+- Risk-level correlation
+- Stability classification
+- Structured operational reporting
+- Future execution-state intelligence expansion
+
+<p>
+This architecture establishes the foundation for future behavioral analysis, historical telemetry correlation, anomaly detection, execution baselining, and Heimdall operational visualization workflows.
+</p>
+
+<p>
+GateKeeper is evolving toward centralized intelligence orchestration,
+allowing multiple security analysis subsystems to contribute normalized
+findings into a unified reporting and scoring pipeline.
+</p>
+
 
 <p>
 GateKeeper is evolving toward centralized intelligence orchestration,
@@ -82,9 +114,9 @@ Risk scores are dynamically calculated based on structured finding severity and 
 | Module | Responsibility |
 |---|---|
 | `security.py` | Security intelligence orchestration including exposure analysis, header validation, authorization analysis, and structured findings generation |
-| `output.py` | Reporting orchestration, structured findings rendering, posture scoring, and export coordination |
+| `output.py` | Operational telemetry orchestration, structured findings rendering, posture scoring, lifecycle reporting, and export coordination |
 | `token_analysis.py` | Token intelligence subsystem responsible for JWT validation, entropy analysis, token classification, and anomaly detection |
-| `test_endpoints.py` | Endpoint execution orchestration |
+| `test_endpoints.py` | Endpoint execution orchestration and response lifecycle validation |
 
 ---
 
@@ -207,6 +239,12 @@ Planned future enhancements include:
 - CI/CD integration pipelines
 - Config-driven rule management
 - Intelligent anomaly detection
+- Operational telemetry dashboards
+- Historical execution correlation
+- Behavioral anomaly detection
+- Execution-state baselining
+- Heimdall operational visualization engine
+- Adaptive orchestration intelligence
 
 ---
 
