@@ -29,17 +29,37 @@ Send API Request → BASE_URL
       ↓
 Receive API Response
       ↓
-[ Detection Engine ]
+Developer / QA
+      ↓
+Run GateKeeper (pytest)
+      ↓
+Send API Request → BASE_URL
+      ↓
+Receive API Response
+      ↓
+[ Response Intelligence Engine ]
   - Sensitive Data Detection
   - Token Analysis
   - Header Validation
   - Information Leakage Detection
+  - Unauthorized Access Analysis
       ↓
 [ Security Posture Scoring ]
       ↓
-[ Output ]
-  - Terminal Report
-  - JSON Report (optional)
+[ Operational Telemetry Aggregation ]
+  - Endpoint Tracking
+  - Timeout Tracking
+  - Success / Failure Correlation
+  - Risk Aggregation
+  - Stability Classification
+      ↓
+[ Structured Reporting ]
+  - Terminal Intelligence Output
+  - JSON Telemetry Export
+      ↓
+[ CI/CD Decision Engine ]
+  ✔ Pass Deployment
+  ❌ Block Deployment
       ↓
 [ CI/CD Decision ]
   ✔ Pass Deployment
@@ -125,6 +145,9 @@ pytest tests/ -v
       <li>Token anomalies</li>
       <li>Security headers</li>
       <li>Information leakage</li>
+      <li>Aggregate operational telemetry across endpoint workflows</li>
+      <li>Generate centralized execution-state summaries</li>
+      <li>Evaluate overall platform stability and risk posture</li>
     </ul>
   </li>
   <li>
@@ -158,11 +181,36 @@ pytest tests/ -v
 
 <h2>📊 Output Artifacts</h2>
 
+<h3>🧠 Operational Telemetry Engine</h3>
+
+<p>
+GateKeeper now includes centralized operational telemetry orchestration designed to aggregate execution-state intelligence across API security workflows.
+</p>
+
+<p>
+The telemetry subsystem tracks:
+</p>
+
+<ul>
+  <li>Endpoint execution state</li>
+  <li>Success / failure ratios</li>
+  <li>Timeout resilience</li>
+  <li>Risk-level aggregation</li>
+  <li>Security score correlation</li>
+  <li>Platform stability classification</li>
+</ul>
+
+<p>
+This architecture establishes the foundation for future historical telemetry analysis, anomaly detection, execution baselining, and Heimdall operational visualization workflows.
+</p>
+
 <p>After execution:</p>
 
 <ul>
-  <li>📄 Terminal Report (real-time results)</li>
-  <li>📁 JSON Report (for automation and auditing)</li>
+  <li>📄 Structured Operational Telemetry Report</li>
+  <li>📁 JSON Intelligence Export</li>
+  <li>📊 Aggregated Security Posture Metrics</li>
+  <li>🧠 Centralized Execution-State Summary</li>
 </ul>
 
 <hr>
@@ -198,7 +246,7 @@ Every push and pull request to the <code>main</code> branch automatically trigge
   <li>📦 Dependency installation</li>
   <li>🧪 Automated pytest execution</li>
   <li>🌐 Clean Ubuntu environment validation</li>
-  <li>🔄 Regression and architecture stability checks</li>
+  <li>🔄 Regression, telemetry integrity, and orchestration stability validation</li>
 </ul>
 
 <p>
@@ -229,7 +277,7 @@ This represents an important evolution in GateKeeper's engineering maturity by i
 </p>
 
 <blockquote>
-From Validation to Intelligence.<br>
+From Validation to Operational Intelligence. <br>
 From GateKeeper to Heimdall.
 </blockquote>
 
@@ -299,4 +347,15 @@ Scoring thresholds and deployment enforcement policies are actively evolving as 
   <li>⚡ Integrates directly into developer workflows</li>
   <li>🚀 Enables shift-left security practices</li>
   <li>🧪 Bridges QA testing with security validation</li>
+</ul>
+
+<h2>🔮 Future Deployment Evolution</h2>
+
+<ul>
+  <li>Operational telemetry dashboards</li>
+  <li>Historical execution-state correlation</li>
+  <li>Adaptive deployment risk analysis</li>
+  <li>Behavioral anomaly detection</li>
+  <li>Heimdall visualization integration</li>
+  <li>Telemetry-driven deployment enforcement</li>
 </ul>
